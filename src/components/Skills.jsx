@@ -115,7 +115,7 @@ export default function Skills() {
           transition={{ duration: 0.6 }}
           className="mb-12"
         >
-          <p className="text-accent font-mono text-sm mb-2">02. skills</p>
+          <p className="text-accent font-mono text-sm mb-2">03. skills</p>
           <h2 className="section-title">What I Work With</h2>
           <div className="w-12 h-1 rounded-full bg-accent mt-3" />
         </motion.div>

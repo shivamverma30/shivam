@@ -10,12 +10,13 @@ import { personal } from '../data';
 
 // Navigation links — add or remove sections as needed
 const navLinks = [
-  { label: 'About',     href: '#about'    },
-  { label: 'Skills',    href: '#skills'   },
-  { label: 'Projects',  href: '#projects' },
-  { label: 'Education', href: '#education'},
-  { label: 'Profiles',  href: '#profiles' },
-  { label: 'Contact',   href: '#contact'  },
+  { label: 'About',      href: '#about'      },
+  { label: 'Experience', href: '#experience' },
+  { label: 'Skills',     href: '#skills'     },
+  { label: 'Projects',   href: '#projects'   },
+  { label: 'Education',  href: '#education'  },
+  { label: 'Profiles',   href: '#profiles'   },
+  { label: 'Contact',    href: '#contact'    },
 ];
 
 export default function Navbar() {

@@ -121,7 +121,7 @@ export default function CodingProfiles() {
           transition={{ duration: 0.6 }}
           className="mb-12"
         >
-          <p className="text-accent font-mono text-sm mb-2">05. coding profiles</p>
+          <p className="text-accent font-mono text-sm mb-2">06. coding profiles</p>
           <h2 className="section-title">Coding Profiles</h2>
           <div className="w-12 h-1 rounded-full bg-accent mt-3" />
           <p className="mt-4 text-sm" style={{ color: 'var(--text-secondary)' }}>
