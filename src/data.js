@@ -29,7 +29,7 @@ export const profiles = {
 /* ── ABOUT ── */
 export const about = {
   bio: [
-    "I am an MCA student at MANIT Bhopal with a 9.05 CGPA, focused on building full-stack products and applied deep learning systems.",
+    "I am an MCA student at MANIT Bhopal with a 9.07 CGPA, focused on building full-stack products and applied deep learning systems.",
     "My work centers on secure authentication, payment workflows, scalable CRUD systems, and cloud deployment across Streamlit, Vercel, and Render.",
   ],
   highlights: [
