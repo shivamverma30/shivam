@@ -11,7 +11,7 @@ export const personal = {
   location: "Bhopal, Madhya Pradesh, India",
   email: "shivam3006.nitb@gmail.com",
   phone: "+91 9696734218",
-  resumeLink: "https://drive.google.com/file/d/1QMjNRU1r3tHLH3UOkOaSjYg3ZhD6-VtZ/view?usp=sharing",
+  resumeLink: "https://drive.google.com/file/d/1SmtNMzO3Vs9rhDCUPSUiYLbUAgxx0z-v/view?usp=drive_link",
   availableForWork: true,
 };
 
