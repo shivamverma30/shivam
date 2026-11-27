@@ -1,6 +1,6 @@
 // src/components/Projects.jsx
 // Two-tier project section:
-//   1. Featured Projects  — large, visually emphasised cards (HemoScan AI, GreenCart)
+//   1. Featured Projects  — large, visually emphasised cards (ROBIN AI, HemoScan AI, GreenCart)
 //   2. Other Projects     — compact secondary grid (Stayhub, CaraKart, SaveKaro, Testify)
 
 import { useRef } from 'react';

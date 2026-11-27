@@ -11,7 +11,7 @@ export const personal = {
   location: "Bhopal, Madhya Pradesh, India",
   email: "shivam3006.nitb@gmail.com",
   phone: "+91 9696734218",
-  resumeLink: "https://drive.google.com/file/d/1K-ID2SIjMDkJusGCj_n7RAC_q2oypvut/view?usp=drive_link",
+  resumeLink: "https://drive.google.com/file/d/1mO14YDQu3hhDQ-mDkN_lfcAuGiZZM-cm/view?usp=drive_link",
   availableForWork: true,
 };
 
@@ -83,6 +83,23 @@ export const skills = {
 /* ── FEATURED PROJECTS ── */
 // Flagship work — displayed first with large, visually emphasized cards.
 export const featuredProjects = [
+  {
+    id: 7,
+    title: "ROBIN AI — Retrieval-Oriented Bot for Intelligent Navigation",
+    description:
+      "Built a multi-tenant Retrieval-Augmented Generation platform that turns private PDF knowledge bases into grounded, source-cited answers. It combines document ingestion and semantic search with configurable LLM providers, tenant-isolated retrieval, knowledge-base management, and an embeddable public chat widget.",
+    highlights: [
+      "PDF ingestion, semantic chunking, and source-cited RAG answers",
+      "Jina AI embeddings with tenant-scoped Qdrant vector search",
+      "Gemini, Groq, and OpenRouter provider fallback",
+      "Embeddable chat widget with English/Hindi voice input and playback",
+    ],
+    tech: ["Python", "FastAPI", "React", "PostgreSQL", "Jina AI", "Qdrant", "Gemini", "Groq", "OpenRouter"],
+    github: "https://github.com/shivamverma30/ROBIN",
+    live: "https://robinai2201.vercel.app/",
+    gradient: "from-cyan-500 to-blue-600",
+    label: "Applied AI · RAG Platform",
+  },
   {
     id: 1,
     title: "HemoScan AI — Blood Group Prediction via Fingerprint Analysis",
